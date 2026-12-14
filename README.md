@@ -88,6 +88,12 @@ SHA256
 
 SHA-256 verifies file integrity, not publisher identity. This EXE is unsigned. If Windows prevents launch, stop and report the message; the guide does not require changing Windows security settings.
 
+## Documentation & Contributing
+
+- Documentation: [`docs/`](docs/)
+- Contributing guidelines: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- Automated tests: [`tests/`](tests/)
+
 [MIT License](LICENSE) · [Security](SECURITY.md)
 
 Unofficial community software, unaffiliated with Mihomo, Clash Verge Rev or Microsoft.
